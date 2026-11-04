@@ -26,6 +26,8 @@ from .inference import load_predictor
 from .preprocessing import MAX_FRAMES, normalize_frames
 from .token_utils import verify_token
 
+import utils.transport
+import utils.session
 logging.basicConfig(level=os.getenv("LOG_LEVEL", "INFO"))
 log = logging.getLogger("ethsl")
 

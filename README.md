@@ -93,50 +93,6 @@ cd AI-Powered-Mock-Interview-Marketplace-Platform
 ```bash
 npm install
 ```
-
-### 3. Configure Environment Variables
-
-Create a `.env.local` file in the project root and configure the following variables.
-
-```env
-# Clerk Authentication
-NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=
-CLERK_SECRET_KEY=
-
-# PostgreSQL / Supabase
-DATABASE_URL=
-
-# Stream Video and Chat
-NEXT_PUBLIC_STREAM_API_KEY=
-STREAM_SECRET_KEY=
-
-# Google Gemini
-GEMINI_API_KEY=
-
-# Arcjet Security
-ARCJET_KEY=
-
-# Resend Email
-RESEND_API_KEY=
-
-# Payout Administration
-ADMIN_EMAIL=
-ADMIN_PAYOUT_PASSWORD=
-
-# Application URL
-NEXT_PUBLIC_APP_URL=http://localhost:3000
-
-# Collaborative Code Editor
-NEXT_PUBLIC_COLLAB_WS_URL=ws://localhost:1234
-
-# Reminder Cron Security
-CRON_SECRET=
-
-# Ethiopian Sign Language Recognition
-SIGN_SESSION_SECRET=
-SIGN_RECOGNITION_WS_URL=ws://localhost:8000
-```
-
 **Important configuration notes:**
 
 - Obtain each credential from its corresponding provider dashboard.
